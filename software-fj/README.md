@@ -11,15 +11,15 @@ Aplicación de consola para gestionar clientes, servicios y reservas de **Softwa
 
 Abre una terminal en la carpeta del proyecto y ejecuta:
 
-```bash
+bash
 python main.py
-```
+
 
 En Windows también puedes probar:
 
-```powershell
+powershell
 py main.py
-```
+
 
 El programa ejecuta una demostración con operaciones correctas y errores esperados. Si una operación falla, muestra un mensaje y continúa con la siguiente. Al iniciar, crea `logs/software_fj.log` para guardar eventos y errores.
 
